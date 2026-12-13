@@ -1,0 +1,7 @@
+AI agents are autonomous systems that combine large
+language models, memory and external tools to achieve
+specific goals.
+
+Unlike traditional chatbots, they can interact with
+their environment, execute actions and use the results
+to determine their next steps.
